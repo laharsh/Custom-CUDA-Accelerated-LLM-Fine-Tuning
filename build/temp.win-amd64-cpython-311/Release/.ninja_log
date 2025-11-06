@@ -1,0 +1,6 @@
+# ninja log v7
+43	48639	7838060485918278	C:/Users/lahar/CUDA_Projects/build/temp.win-amd64-cpython-311/Release/csrc/custom_ops.obj	f3f7661dab44c406
+66	255699	7838060486142195	C:/Users/lahar/CUDA_Projects/build/temp.win-amd64-cpython-311/Release/csrc/flash_attention_cuda.obj	41b3b2796e41b530
+111	256675	7838060486586654	C:/Users/lahar/CUDA_Projects/build/temp.win-amd64-cpython-311/Release/csrc/quantized_matmul_backward_cuda.obj	ecac395005a785f6
+85	266631	7838060486326504	C:/Users/lahar/CUDA_Projects/build/temp.win-amd64-cpython-311/Release/csrc/pruning_cuda.obj	1e3a9041cc5531ef
+136	267550	7838060486836529	C:/Users/lahar/CUDA_Projects/build/temp.win-amd64-cpython-311/Release/csrc/quantized_matmul_cuda.obj	95f449f27687fb80

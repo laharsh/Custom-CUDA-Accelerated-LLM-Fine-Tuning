@@ -1,0 +1,176 @@
+Using pip 25.2 from C:\Users\lahar\AppData\Local\Programs\Python\Python311\Lib\site-packages\pip (python 3.11)
+Obtaining file:///C:/Users/lahar/CUDA_Projects
+  Preparing metadata (setup.py): started
+  Running command python setup.py egg_info
+  running egg_info
+  creating C:\Users\lahar\AppData\Local\Temp\pip-pip-egg-info-rx83to49\custom_llm_ops.egg-info
+  writing C:\Users\lahar\AppData\Local\Temp\pip-pip-egg-info-rx83to49\custom_llm_ops.egg-info\PKG-INFO
+  writing dependency_links to C:\Users\lahar\AppData\Local\Temp\pip-pip-egg-info-rx83to49\custom_llm_ops.egg-info\dependency_links.txt
+  writing top-level names to C:\Users\lahar\AppData\Local\Temp\pip-pip-egg-info-rx83to49\custom_llm_ops.egg-info\top_level.txt
+  writing manifest file 'C:\Users\lahar\AppData\Local\Temp\pip-pip-egg-info-rx83to49\custom_llm_ops.egg-info\SOURCES.txt'
+  reading manifest file 'C:\Users\lahar\AppData\Local\Temp\pip-pip-egg-info-rx83to49\custom_llm_ops.egg-info\SOURCES.txt'
+  writing manifest file 'C:\Users\lahar\AppData\Local\Temp\pip-pip-egg-info-rx83to49\custom_llm_ops.egg-info\SOURCES.txt'
+  Preparing metadata (setup.py): finished with status 'done'
+Installing collected packages: custom_llm_ops
+  Attempting uninstall: custom_llm_ops
+    Found existing installation: custom_llm_ops 0.0.0
+    Uninstalling custom_llm_ops-0.0.0:
+      Removing file or directory c:\users\lahar\appdata\local\programs\python\python311\lib\site-packages\custom_llm_ops-0.0.0.dist-info\
+      Removing file or directory c:\users\lahar\appdata\local\programs\python\python311\lib\site-packages\custom_llm_ops.cp311-win_amd64.pyd
+      Successfully uninstalled custom_llm_ops-0.0.0
+  DEPRECATION: Legacy editable install of custom_llm_ops==0.1.0 from file:///C:/Users/lahar/CUDA_Projects (setup.py develop) is deprecated. pip 25.3 will enforce this behaviour change. A possible replacement is to add a pyproject.toml or enable --use-pep517, and use setuptools >= 64. If the resulting installation is not behaving as expected, try using --config-settings editable_mode=compat. Please consult the setuptools documentation for more information. Discussion can be found at https://github.com/pypa/pip/issues/11457
+  Running setup.py develop for custom_llm_ops
+    Running command python setup.py develop
+    running develop
+    C:\Users\lahar\AppData\Local\Programs\Python\Python311\Lib\site-packages\setuptools\_distutils\cmd.py:90: DevelopDeprecationWarning: develop command is deprecated.
+    !!
+
+            ********************************************************************************
+            Please avoid running ``setup.py`` and ``develop``.
+            Instead, use standards-based tools like pip or uv.
+
+            This deprecation is overdue, please update your project and remove deprecated
+            calls to avoid build errors in the future.
+
+            See https://github.com/pypa/setuptools/issues/917 for details.
+            ********************************************************************************
+
+    !!
+      self.initialize_options()
+    WARNING: Ignoring invalid distribution ~ustom-llm-ops (C:\Users\lahar\AppData\Local\Programs\Python\Python311\Lib\site-packages)
+    Obtaining file:///C:/Users/lahar/CUDA_Projects
+      Installing build dependencies: started
+      Installing build dependencies: finished with status 'done'
+      Checking if build backend supports build_editable: started
+      Checking if build backend supports build_editable: finished with status 'done'
+      Getting requirements to build editable: started
+      Getting requirements to build editable: finished with status 'error'
+      error: subprocess-exited-with-error
+
+      Getting requirements to build editable did not run successfully.
+      exit code: 1
+
+      [23 lines of output]
+      Traceback (most recent call last):
+        File "C:\Users\lahar\AppData\Local\Programs\Python\Python311\Lib\site-packages\pip\_vendor\pyproject_hooks\_in_process\_in_process.py", line 389, in <module>
+          main()
+        File "C:\Users\lahar\AppData\Local\Programs\Python\Python311\Lib\site-packages\pip\_vendor\pyproject_hooks\_in_process\_in_process.py", line 373, in main
+          json_out["return_val"] = hook(**hook_input["kwargs"])
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        File "C:\Users\lahar\AppData\Local\Programs\Python\Python311\Lib\site-packages\pip\_vendor\pyproject_hooks\_in_process\_in_process.py", line 157, in get_requires_for_build_editable
+          return hook(config_settings)
+                 ^^^^^^^^^^^^^^^^^^^^^
+        File "C:\Users\lahar\AppData\Local\Temp\pip-build-env-ms759sdi\overlay\Lib\site-packages\setuptools\build_meta.py", line 473, in get_requires_for_build_editable
+          return self.get_requires_for_build_wheel(config_settings)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        File "C:\Users\lahar\AppData\Local\Temp\pip-build-env-ms759sdi\overlay\Lib\site-packages\setuptools\build_meta.py", line 331, in get_requires_for_build_wheel
+          return self._get_build_requires(config_settings, requirements=[])
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        File "C:\Users\lahar\AppData\Local\Temp\pip-build-env-ms759sdi\overlay\Lib\site-packages\setuptools\build_meta.py", line 301, in _get_build_requires
+          self.run_setup()
+        File "C:\Users\lahar\AppData\Local\Temp\pip-build-env-ms759sdi\overlay\Lib\site-packages\setuptools\build_meta.py", line 512, in run_setup
+          super().run_setup(setup_script=setup_script)
+        File "C:\Users\lahar\AppData\Local\Temp\pip-build-env-ms759sdi\overlay\Lib\site-packages\setuptools\build_meta.py", line 317, in run_setup
+          exec(code, locals())
+        File "<string>", line 2, in <module>
+      ModuleNotFoundError: No module named 'torch'
+      [end of output]
+
+      note: This error originates from a subprocess, and is likely not a problem with pip.
+
+    [notice] A new release of pip is available: 25.2 -> 25.3
+    [notice] To update, run: python.exe -m pip install --upgrade pip
+    error: subprocess-exited-with-error
+
+    Getting requirements to build editable did not run successfully.
+    exit code: 1
+
+    See above for output.
+
+    note: This error originates from a subprocess, and is likely not a problem with pip.
+    Traceback (most recent call last):
+      File "<string>", line 2, in <module>
+      File "<pip-setuptools-caller>", line 35, in <module>
+      File "C:\Users\lahar\CUDA_Projects\setup.py", line 5, in <module>
+        setup(
+      File "C:\Users\lahar\AppData\Local\Programs\Python\Python311\Lib\site-packages\setuptools\__init__.py", line 115, in setup
+        return distutils.core.setup(**attrs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      File "C:\Users\lahar\AppData\Local\Programs\Python\Python311\Lib\site-packages\setuptools\_distutils\core.py", line 186, in setup
+        return run_commands(dist)
+               ^^^^^^^^^^^^^^^^^^
+      File "C:\Users\lahar\AppData\Local\Programs\Python\Python311\Lib\site-packages\setuptools\_distutils\core.py", line 202, in run_commands
+        dist.run_commands()
+      File "C:\Users\lahar\AppData\Local\Programs\Python\Python311\Lib\site-packages\setuptools\_distutils\dist.py", line 1002, in run_commands
+        self.run_command(cmd)
+      File "C:\Users\lahar\AppData\Local\Programs\Python\Python311\Lib\site-packages\setuptools\dist.py", line 1102, in run_command
+        super().run_command(command)
+      File "C:\Users\lahar\AppData\Local\Programs\Python\Python311\Lib\site-packages\setuptools\_distutils\dist.py", line 1021, in run_command
+        cmd_obj.run()
+      File "C:\Users\lahar\AppData\Local\Programs\Python\Python311\Lib\site-packages\setuptools\command\develop.py", line 39, in run
+        subprocess.check_call(cmd)
+      File "C:\Users\lahar\AppData\Local\Programs\Python\Python311\Lib\subprocess.py", line 413, in check_call
+        raise CalledProcessError(retcode, cmd)
+    subprocess.CalledProcessError: Command '['C:\\Users\\lahar\\AppData\\Local\\Programs\\Python\\Python311\\python.exe', '-m', 'pip', 'install', '-e', '.', '--use-pep517', '--no-deps']' returned non-zero exit status 1.
+    error: subprocess-exited-with-error
+    
+    python setup.py develop did not run successfully.
+    exit code: 1
+    
+    See above for output.
+    
+    note: This error originates from a subprocess, and is likely not a problem with pip.
+    full command: 'C:\Users\lahar\AppData\Local\Programs\Python\Python311\python.exe' -c '
+    exec(compile('"'"''"'"''"'"'
+    # This is <pip-setuptools-caller> -- a caller that pip uses to run setup.py
+    #
+    # - It imports setuptools before invoking setup.py, to enable projects that directly
+    #   import from `distutils.core` to work with newer packaging standards.
+    # - It provides a clear error message when setuptools is not installed.
+    # - It sets `sys.argv[0]` to the underlying `setup.py`, when invoking `setup.py` so
+    #   setuptools doesn'"'"'t think the script is `-c`. This avoids the following warning:
+    #     manifest_maker: standard file '"'"'-c'"'"' not found".
+    # - It generates a shim setup.py, for handling setup.cfg-only projects.
+    import os, sys, tokenize, traceback
+    
+    try:
+        import setuptools
+    except ImportError:
+        print(
+            "ERROR: Can not execute `setup.py` since setuptools failed to import in "
+            "the build environment with exception:",
+            file=sys.stderr,
+        )
+        traceback.print_exc()
+        sys.exit(1)
+    
+    __file__ = %r
+    sys.argv[0] = __file__
+    
+    if os.path.exists(__file__):
+        filename = __file__
+        with tokenize.open(__file__) as f:
+            setup_py_code = f.read()
+    else:
+        filename = "<auto-generated setuptools caller>"
+        setup_py_code = "from setuptools import setup; setup()"
+    
+    exec(compile(setup_py_code, filename, "exec"))
+    '"'"''"'"''"'"' % ('"'"'C:\\Users\\lahar\\CUDA_Projects\\setup.py'"'"',), "<pip-setuptools-caller>", "exec"))' develop --no-deps
+    cwd: C:\Users\lahar\CUDA_Projects\\
+  Rolling back uninstall of custom_llm_ops
+  Moving to c:\users\lahar\appdata\local\programs\python\python311\lib\site-packages\custom_llm_ops-0.0.0.dist-info\
+   from C:\Users\lahar\AppData\Local\Programs\Python\Python311\Lib\site-packages\~ustom_llm_ops-0.0.0.dist-info
+  Moving to c:\users\lahar\appdata\local\programs\python\python311\lib\site-packages\custom_llm_ops.cp311-win_amd64.pyd
+   from C:\Users\lahar\AppData\Local\Temp\pip-uninstall-_ajt4prf\custom_llm_ops.cp311-win_amd64.pyd
+
+[notice] A new release of pip is available: 25.2 -> 25.3
+[notice] To update, run: python.exe -m pip install --upgrade pip
+error: subprocess-exited-with-error
+
+python setup.py develop did not run successfully.
+exit code: 1
+
+See above for output.
+
+note: This error originates from a subprocess, and is likely not a problem with pip.
